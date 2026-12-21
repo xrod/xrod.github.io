@@ -7,7 +7,9 @@ author_profile: true
 
 You can find all my articles on my [Scholar profile](https://scholar.google.com/citations?user=_au_HbkAAAAJ&hl=en) and my [iNSPIRE page](https://inspirehep.net/authors/1730721?ui-citation-summary=true)
 
-### Few-author publications in international refereed journals
+### Publications in international refereed journals (excluding papers as member of a large collaboration, see below)
+
+- [**Active Galactic Nuclei as Beyond the Standard Model Laboratories: a White Paper**](https://arxiv.org/pdf/2611.21736). G. Herrera, F. Sala, P. Ullio, M. C. Bentz, C. Blanco, R. Caiozzo, M. Cermeño, M. Cerruti, J. M. Cline, A. G. De Marchi, P. Di Cintio, A. Granelli, R. A. Gustafson, B. J. Kavanagh, C. Lagunas Gualda, K. Murase, T. Okawa, **X. Rodrigues**, L. Ubaldi, and G. Zaharijas (2026, submitted to JCAP) [arxiv:2611.21736](https://arxiv.org/pdf/2611.21736)
 
 -   [**Self-consistent modeling of energy-dependent synchrotron polarization in blazars with application to Mrk 421**](https://arxiv.org/pdf/2609.26574). F. Apel, M. Tisang, V. B. Martins, **X. Rodrigues**, M. Böttcher, and A. Franckowiak (2026, submitted to A&A) [arxiv:2609.26574](arxiv:2609.26574) 
 
@@ -45,7 +47,7 @@ You can find all my articles on my [Scholar profile](https://scholar.google.com/
 
 - [**Neutrinos and Ultra-High-Energy Cosmic-Ray Nuclei from Blazars**](https://arxiv.org/pdf/1711.02091). **X. Rodrigues**, A. Fedynitch, S. Gao, D. Boncioli, W. Winter (2018) [*Astrophys. J.* 854, 54](https://iopscience.iop.org/article/10.3847/1538-4357/aaa7ee)
   
-### Publications with large collaborations in international refereed journals
+### Publications in international refereed journals as a member of a large collaboration
 
 - [**KM3NeT/ARCA stacking search for high-energy neutrino point sources: the case of ultra-luminous infrared galaxies and blazars**](https://arxiv.org/abs/2608.06163). KM3NeT Collaboration (2026) [arxiv:2609.03609](https://arxiv.org/abs/2608.06163) (submitted)
 
