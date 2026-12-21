@@ -10,22 +10,24 @@ redirect_from:
 {% include base_path %}
 
 
-I am a postdoctoral fellow at the [Astroparticle and Cosmology Laboratory (APC)](https://apc.u-paris.fr/en) at [Paris Cité University](https://u-paris.fr/)  
-and a visiting researcher at [DESY](https://desy.de/), the German Electron Synchrotron, at the Zeuthen campus, near Berlin.
-
-Previous experience
+Research experience
 ======
 
-* **Apr-May 2025** – Visiting scientist at the National Cheng-Kung University (NCKU) in Tainan, Taiwan  
-  National Science and Technology Council of Taiwan Grant 113-2111-M-006-002
-  
-* **2023-2025** – Postdoc at the [European Southen Observatory](https://www.eso.org/sci/meetings/2024/SummerResearch2024.html) in Garching by Munich, Germany with [Paolo Padovani](https://www.eso.org/~ppadovan/padovani.html) 
+* **Nov 2025 - Present** – Postdoctoral fellow at the [Astroparticle and Cosmology Laboratory (APC)](https://apc.u-paris.fr/en) at [Paris Cité University](https://u-paris.fr/)
 
-* **2021-2023** – Postdoc at the Ruhr University Bochum, Germany with [Anna Franckowiak](https://people.astro.ruhr-uni-bochum.de/afranck/group.html) 
+* **Apr-May 2025** – Visiting scientist, National Cheng-Kung University (NCKU), Tainan, Taiwan  
+  Hosted by Dr. Chun-Sung Jao (Institute of Space and Plasma Science, Grant 113-2111-M-006-002)
 
-* **2019-2021** – Postdoc at the [German Electron Synchrotron DESY]([https://people.astro.ruhr-uni-bochum.de/afranck/group.html](https://astroparticle-physics.desy.de/) in Zeuthen, Germany
+* **Jan-Mar 2024** – Visiting scientist at Khalifa University, Abu Dhabi  
+  Hosted by Prof. Dr. Arjen van Vliet
 
-* **2016-2019** – Graduate researcher at DESY, working on the [NEUCOS](https://www.zeuthen.desy.de/~wwinter/) project (ERC CoG, PI Walter Winter)
+* **2023-2025** – Postdoc at the [European Southen Observatory](https://www.eso.org/sci/meetings/2024/SummerResearch2024.html) in Garching by Munich, Germany working with Dr. [Paolo Padovani](https://www.eso.org/~ppadovan/padovani.html) 
+
+* **2021-2023** – Postdoc at the Ruhr University Bochum, Germany with Prof. Dr. [Anna Franckowiak](https://people.astro.ruhr-uni-bochum.de/afranck/group.html) 
+
+* **2019-2021** – Postdoc at the [German Electron Synchrotron DESY]([https://people.astro.ruhr-uni-bochum.de/afranck/group.html](https://astroparticle-physics.desy.de/) at the Zeuthen campus, near Berlin, Germany
+
+* **2016-2019** – Graduate researcher at [DESY](https://desy.de/), working on the [NEUCOS](https://www.zeuthen.desy.de/~wwinter/) project (ERC CoG, PI Dr. Walter Winter)
 
 Education
 ======
@@ -47,10 +49,13 @@ Education
 [Teaching and student supervision](https://xrod.github.io/teaching/)
 ======
 
-Other contributions to the community
+Software development
 ======
 
-I have been invited to review ~20 manuscripts for *Physical Review Letters*, *Nature Communications*, *The Astrophysical Journal*, *Astronomy &
-Astrophysics*, *Monthly Notices of the Royal Astronomical Society*, *Physical Review D*, and *Journal of Cosmology and Astroparticle Physics*.
+I am a developer of the astrophysical simulation software [AM3](https://am3.readthedocs.io/en/latest/), a world-leading multi-messenger framework.
 
-I have also been invited as proposal reviewer by the Polish National Science Center (NCN).
+Software
+======
+
+I have been invited to review ~25 manuscripts for *Physical Review Letters*, *Nature Communications*, *The Astrophysical Journal*, *Astronomy &
+Astrophysics*, *Monthly Notices of the Royal Astronomical Society*, *Physical Review D*, and *Journal of Cosmology and Astroparticle Physics*, among others. I have been invited as proposal reviewer by the Polish National Science Center (NCN).
