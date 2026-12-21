@@ -9,6 +9,10 @@ author_profile: true
 
 ### Invited plenary talks at international conferences
 
+- **9 Dec 2026 - [Neutrinos in the Multi-Messenger Era, UCLouvain, Louvain-la-Neuve, Belgium](https://agenda.irmp.ucl.ac.be/event/5812/timetable/#20261209.detailed)**  
+  [*Neutrino emission from blazars*](https://agenda.irmp.ucl.ac.be/event/5812/contributions/16901/attachments/3876/5244/rodrigues_louvain.pdf)
+
+  
 - **15 Sep 2026 - Illuminating the Active Universe, ESO, Garching, Germany**  
   [*Uniting optical, gamma-ray, and neutrino data a decade after the first neutrino blazar*](https://indico.global/event/17292/contributions/164853/attachments/76334/148117/rodrigues_padovani_slides.pdf)
 
@@ -47,6 +51,9 @@ author_profile: true
   [*Theoretical Interpretation of the Historical Flare of TXS 0506+056*](https://indico.desy.de/event/22051/contributions/45283/attachments/29222/36698/pahen_talk_rodrigues.pdf)  
 
 ### Invited seminar talks
+
+- **08 Jul 2026 — Max Planck Institute for Radio Astronomy**  
+  *AGN Modeling: Challenges and Prospects*  
 
 - **Mar–Apr 2025 — Research stay and cycle of talks in Taiwan**  
   Invited series of four [public seminars](https://www.lecospa.ntu.edu.tw/talks/the-case-for-black-hole-jets-as-ultra-high-energy-neutrino-sources) at leading Taiwanese universities  
