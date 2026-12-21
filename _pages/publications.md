@@ -38,6 +38,10 @@ You can find all my articles on my [Scholar profile](https://scholar.google.com/
 - [**Active Galactic Nuclei as the Origin of Ultrahigh-Energy Cosmic Rays**](https://arxiv.org/pdf/2003.08392). **X. Rodrigues**, J. Heinze, A. Palladino, A. van Vliet, W. Winter (2021)
   [*Phys. Rev. Lett.* 126, 191101](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.126.191101)
 
+- [**Probing the Magnetic Field in the GW170817 Outflow Using H.E.S.S. Observations**](https://arxiv.org/abs/2004.10105)  
+  H.E.S.S. Collaboration and **X. Rodrigues** (2020)
+  [*Astrophys. J. Lett.* 894, L16](https://iopscience.iop.org/article/10.3847/2041-8213/ab8b59) (corresponding author)
+
 - [**Leptohadronic Blazar Models Applied to the 2014–15 Flare of TXS 0506+056**](https://arxiv.org/pdf/1812.05939). **X. Rodrigues**, S. Gao, A. Fedynitch, A. Palladino, W. Winter (2019) [*Astrophys. J. Lett.* 874, L29](https://iopscience.iop.org/article/10.3847/2041-8213/ab1267)
 
 - [**Binary neutron star merger remnants as sources of cosmic rays below the “Ankle”**](https://arxiv.org/pdf/1806.01624). **X. Rodrigues**, D. Biehl, D. Boncioli, A. M. Taylor (2019) [*Astropart. Phys.* 106](https://inspirehep.net/files/7c1627977da6ac224201b6491d0d1c9c)
@@ -49,13 +53,15 @@ You can find all my articles on my [Scholar profile](https://scholar.google.com/
   
 ### Publications in international refereed journals as a member of a large collaboration
 
-- [**KM3NeT/ARCA stacking search for high-energy neutrino point sources: the case of ultra-luminous infrared galaxies and blazars**](https://arxiv.org/abs/2608.06163). KM3NeT Collaboration (2026) [arxiv:2609.03609](https://arxiv.org/abs/2608.06163) (submitted)
+- [**Searches for coincident Gravitational Waves and High-Energy Neutrinos from the KM3NeT and ANTARES telescopes during O3**](https://arxiv.org/abs/2610.29436). KM3NeT Collaboration (2026) [arxiv:2610.29436](https://arxiv.org/abs/2610.29436) (submitted)
+
+- [**KM3NeT/ARCA stacking search for high-energy neutrino point sources: the case of ultra-luminous infrared galaxies and blazars**](https://arxiv.org/abs/2609.03609). KM3NeT Collaboration (2026) [arxiv:2609.03609](https://arxiv.org/abs/2609.03609) (submitted)
 
 - [**Search for an all-sky and a Galactic Ridge diffuse neutrino emission with the first 2 years of KM3NeT/ARCA data**](https://arxiv.org/abs/2609.03609). KM3NeT Collaboration (2026) [arxiv:2609.03609](https://arxiv.org/abs/2609.03609) (submitted)
 
-- [**Time-dependent modelling of short-term variability in the TeV-blazar VER J0521+211 during the major flare in 2020**](https://arxiv.org/pdf/2412.15836). MAGIC Collaboration (2025) [*Astron. Astrophys.* 694, A308](https://doi.org/10.1051/0004-6361/202451378)
+- [**Time-dependent modelling of short-term variability in the TeV-blazar VER J0521+211 during the major flare in 2020**](https://arxiv.org/abs/2412.15836). MAGIC Collaboration (2025) [*Astron. Astrophys.* 694, A308](https://doi.org/10.1051/0004-6361/202451378)
   
-- [**Probing the Magnetic Field in the GW170817 Outflow Using H.E.S.S. Observations**](https://arxiv.org/pdf/2004.10105)  
+- [**Probing the Magnetic Field in the GW170817 Outflow Using H.E.S.S. Observations**](https://arxiv.org/abs/2004.10105)  
   H.E.S.S. Collaboration and **X. Rodrigues** (2020)
   [*Astrophys. J. Lett.* 894, L16](https://iopscience.iop.org/article/10.3847/2041-8213/ab8b59) 
 
