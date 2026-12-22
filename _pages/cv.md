@@ -21,13 +21,16 @@ Research experience
 * **Jan-Mar 2024** – Visiting scientist at Khalifa University, Abu Dhabi  
   Hosted by Prof. Dr. Arjen van Vliet
 
-* **2023-2025** – Postdoc at the [European Southen Observatory](https://www.eso.org/sci/meetings/2024/SummerResearch2024.html) in Garching by Munich, Germany working with Dr. [Paolo Padovani](https://www.eso.org/~ppadovan/padovani.html) 
+* **2023-2025** – Postdoc at the [European Southen Observatory](https://www.eso.org/sci/meetings/2024/SummerResearch2024.html) in Garching by Munich, Germany
+ with Dr. [Paolo Padovani](https://www.eso.org/~ppadovan/padovani.html) 
 
-* **2021-2023** – Postdoc at the Ruhr University Bochum, Germany with Prof. Dr. [Anna Franckowiak](https://people.astro.ruhr-uni-bochum.de/afranck/group.html) 
+* **2021-2023** – Postdoc at the Ruhr University Bochum, Germany
+with Prof. Dr. [Anna Franckowiak](https://people.astro.ruhr-uni-bochum.de/afranck/group.html) 
 
-* **2019-2021** – Postdoc at the [German Electron Synchrotron DESY]([https://people.astro.ruhr-uni-bochum.de/afranck/group.html](https://astroparticle-physics.desy.de/) at the Zeuthen campus, near Berlin, Germany
+* **2019-2021** – Postdoc at the [German Electron Synchrotron DESY]([https://people.astro.ruhr-uni-bochum.de/afranck/group.html](https://astroparticle-physics.desy.de/) at the Zeuthen campus near Berlin, Germany
 
-* **2016-2019** – Graduate researcher at [DESY](https://desy.de/), working on the [NEUCOS](https://www.zeuthen.desy.de/~wwinter/) project (ERC CoG, PI Dr. Walter Winter)
+* **2016-2019** – Graduate researcher at [DESY](https://desy.de/) Zeuthen, Germany
+working on the [NEUCOS](https://www.zeuthen.desy.de/~wwinter/) project (ERC CoG, PI Dr. Walter Winter)
 
 Education
 ======
@@ -54,8 +57,10 @@ Software development
 
 I am a developer of the astrophysical simulation software [AM3](https://am3.readthedocs.io/en/latest/), a world-leading multi-messenger framework.
 
-Software
+Reviewer for journals and evaluation panels
 ======
 
-I have been invited to review ~25 manuscripts for *Physical Review Letters*, *Nature Communications*, *The Astrophysical Journal*, *Astronomy &
-Astrophysics*, *Monthly Notices of the Royal Astronomical Society*, *Physical Review D*, and *Journal of Cosmology and Astroparticle Physics*, among others. I have been invited as proposal reviewer by the Polish National Science Center (NCN).
+Reviewer of 25+ manuscripts for *Physical Review Letters*, *Nature Communications*, *The Astrophysical Journal*, *Astronomy &
+Astrophysics*, *Monthly Notices of the Royal Astronomical Society*, *Physical Review D*, and *Journal of Cosmology and Astroparticle Physics (JCAP)*, among others.
+
+Invited Panel Member, Polish National Science Centre (NCN) (2 times)
