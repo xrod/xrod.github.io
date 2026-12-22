@@ -27,8 +27,8 @@ author_profile: true
  
 ### Thesis Supervision
 
-- **Co-supervisor of 3 PhD, 2 MSc, and 3 BSc projects on the interface of article physics and astronomy**  
+- **Co-supervisor of 3 PhD, 2 MSc, and 3 BSc projects on the interface of particle physics and astronomy**  
 
   Humboldt University of Berlin, Technical University of Munich, Ruhr University Bochum, University Paris-Cité
 
-  Topics: numerical astroparticle physics, neutrino astronomy, multi-wavelength astronomy 
+  Topics: numerical source simulations, neutrino astronomy, cosmic-ray simulations, multi-wavelength astronomy
